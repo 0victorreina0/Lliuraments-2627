@@ -126,3 +126,5 @@ JocMark compleix els quatre requisits que demana l'activitat:
 Amb aquesta pràctica hem creat JocMark per entendre millor com funcionen els llenguatges de marques. Hem vist que no cal crear un llenguatge molt complicat per poder organitzar dades: amb etiquetes, atributs i unes regles clares ja podem definir un format propi.
 
 JocMark no crea videojocs per si sol, però sí que pot **guardar i organitzar informació sobre videojocs** d'una manera que tant les persones com un programa preparat per llegir-lo puguin entendre.
+
+https://docs.google.com/presentation/d/1_EL3oNlpB4bBLnIh7E0FywpIgidIvE0f/edit?usp=sharing&ouid=110871220152850382245&rtpof=true&sd=true
